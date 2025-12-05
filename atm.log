@@ -1,0 +1,5 @@
+2025-12-05 04:03:40,412 - __main__ - INFO - The entered amount was 501
+2025-12-05 04:03:40,412 - __main__ - ERROR - The entered amount is greater then the current account balance. 
+2025-12-05 04:03:52,745 - __main__ - INFO - The entered amount was 401
+2025-12-05 04:03:52,745 - __main__ - INFO - The remaining balance is 99
+2025-12-05 04:03:52,745 - __main__ - WARNING - The current account balance has reached less then 100.
